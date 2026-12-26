@@ -8,21 +8,16 @@ export const tabs = [
 ] as const;
 export type TabId = (typeof tabs)[number]["id"];
 
-export const projects: { name: string; url?: string; date?: string; text: string; stack: string }[] = [
+export const projects: { name: string; url: string; text: string; stack: string }[] = [
   {
     name: "tesUAA", url: "https://tes.com.de",
-    text: "Matches students with thesis advisors. Each university’s data stays isolated with PostgreSQL Row-Level Security. Real-time chat and over 85% backend test coverage.",
+    text: "Matches students with thesis advisors. Each university’s data stays isolated with PostgreSQL Row-Level Security. Real-time chat and over 85% backend test coverage. First deployed to AWS with ECS Fargate, RDS and CloudFront.",
     stack: "Go, PostgreSQL, React, TypeScript",
   },
   {
     name: "Shellingo", url: "https://shellingo.app",
     text: "Learn English by growing a garden. Spaced repetition decides when each word comes back. Server-rendered, with types generated from the API.",
     stack: "Django, MongoDB, React 19, TanStack Start",
-  },
-  {
-    name: "CreatorMarket", date: "2024",
-    text: "Online store for buyers and sellers, with role-based access.",
-    stack: "ASP.NET Core, Blazor, SQL Server",
   },
 ];
 

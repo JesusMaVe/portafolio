@@ -20,7 +20,7 @@ function Work() {
       {projects.map((p) => (
         <li key={p.name}>
           <h3>{p.name}</h3>
-          {p.url ? <a href={p.url}>{p.url.replace("https://", "")}</a> : <span className="soft">{p.date}</span>}
+          <a href={p.url}>{p.url.replace("https://", "")}</a>
           <p className="lead">{p.text}</p>
           <p>{p.stack}</p>
         </li>
@@ -69,7 +69,7 @@ function Contact() {
     <>
       <p>Open to backend and full-stack roles, remote or in Aguascalientes.</p>
       <div className="line"><a href={`mailto:${EMAIL}`}><Decoded text={EMAIL} ms={25} /></a><button type="button" id="copy" aria-live="polite" onClick={copy}>{label}</button></div>
-      <div className="line"><a href="https://github.com/JesusMaVe">github.com/JesusMaVe</a></div>
+      <div className="line"><a href="https://github.com/JesusMaVe">GitHub</a><a href="https://www.linkedin.com/in/jesus-marentes-4779aa322/">LinkedIn</a></div>
     </>
   );
 }
